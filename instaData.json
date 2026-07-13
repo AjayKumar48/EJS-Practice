@@ -1,0 +1,46 @@
+{
+    "cats" : {
+        "name": "cats",
+        "followers": 25000,
+        "following": 5,
+        "posts": [
+            {
+                "image":"https://r.search.yahoo.com/_ylt=Awrx.OKZH1Vq1AIAV3G7HAx.;_ylu=Y29sbwNzZzMEcG9zAzEEdnRpZAMEc2VjA3Nj/RV=2/RE=1785173146/RO=10/RU=https%3a%2f%2fwww.pinterest.com%2fpin%2f103934703898801363%2f/RK=2/RS=gvYAyD6bLoKTTyN6nyZ84OTbq8Y-",
+                "likes":2000,
+                "comments":120
+            },
+            {
+                "image":"https://r.search.yahoo.com/_ylt=Awrx.OKZH1Vq1AIAWXG7HAx.;_ylu=Y29sbwNzZzMEcG9zAzEEdnRpZAMEc2VjA3Nj/RV=2/RE=1785173146/RO=10/RU=https%3a%2f%2fwww.pinterest.com%2fpin%2fadorable-cat-cutest-feline-moments-ever--242068548717343236%2f/RK=2/RS=g76quRE42_SklMnY_IHF3xr8aHQ-",
+                "likes":4000,
+                "comments":12 
+            },
+            {
+                "image":"https://r.search.yahoo.com/_ylt=Awrx.OKZH1Vq1AIAWnG7HAx.;_ylu=Y29sbwNzZzMEcG9zAzEEdnRpZAMEc2VjA3Nj/RV=2/RE=1785173146/RO=10/RU=https%3a%2f%2fwww.pinterest.com%2fpin%2f20-hilarious-pets-caught-being-nosy-by-these-creators-in-the-latest-tiktok-trend--968414726120684575%2f/RK=2/RS=MwhuC2l2DKFMpd9XUzj8bVqc_LI-",
+                "likes":7000,
+                "comments":189 
+            }
+        ]
+    },
+        "dogs" : {
+        "name": "dogs",
+        "followers": 29000,
+        "following": 95,
+        "posts": [
+            {
+                "image":"https://r.search.yahoo.com/_ylt=AwrKEYvnIFVqOAIAOaC7HAx.;_ylu=Y29sbwNzZzMEcG9zAzEEdnRpZAMEc2VjA3Nj/RV=2/RE=1785173479/RO=10/RU=https%3a%2f%2fwww.pinterest.com%2fpin%2fles-chiens-les-plus-mignon--517702919688892865%2f/RK=2/RS=M1qFXFxo.HPmLqTiNlqABs9_kCo-",
+                "likes":8000,
+                "comments":10
+            },
+            {
+                "image":"https://in.images.search.yahoo.com/search/images;_ylt=AwrKEYvnIFVqOAIASqC7HAx.;_ylu=Y29sbwNzZzMEcG9zAzIEdnRpZAMEc2VjA3Nj?type=E210IN714G91918&p=dog+images&fr=mcafee&th=355&tw=474&imgurl=https%3A%2F%2Fwallpaper.dog%2Flarge%2F5439024.jpg&rurl=https%3A%2F%2Fwallpaper.dog%2Fcute-dog-wallpapers&size=312KB&name=Cute+Dog+Wallpapers+on+WallpaperDog&oid=10&h=1440&w=1920&turl=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.oh5w-VwO-Vz_GV74fOompQHaFj%3Fpid%3DApi&tt=Cute+Dog+Wallpapers+on+WallpaperDog&sigr=0HW5UJsGFYxv&sigit=xJ5f42PoEc8Q&sigi=iz.nAaG0KcKA&sign=6LVBhE8Go9Bt&sigt=6LVBhE8Go9Bt",
+                "likes":1000,
+                "comments":120 
+            },
+            {
+                "image":"https://r.search.yahoo.com/_ylt=AwrKEYvnIFVqOAIAOKC7HAx.;_ylu=Y29sbwNzZzMEcG9zAzEEdnRpZAMEc2VjA3Nj/RV=2/RE=1785173479/RO=10/RU=https%3a%2f%2fwww.pinterest.com%2fpin%2fmeet-our-adorable-new-shih-tzu-puppy-thor--4011087174838024%2f/RK=2/RS=N8mNZLQnnnrXu5qz3tSrcOQDYF8-",
+                "likes":4000,
+                "comments":19 
+            }
+        ]
+}
+}
